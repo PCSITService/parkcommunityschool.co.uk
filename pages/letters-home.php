@@ -142,7 +142,7 @@ include('../partials/header.php');
                 <h4>November 2026</h4>
                 <ul>
                     <li><a href="/assets/letters/2026-11/Primary - School Meals and Allergen Information.pdf" target="_blank">27th November - School Meals and Allergen Information</a></li>
-                    <li><a href="/assets/letters/2026-11/GCSE Ready - Parent Evening 3 dec.pdf" target="_blank">25th November - GCSE Ready - Parent Evening</a></li>
+                    <li><a href="/assets/letters/2026-11/GCSE Ready - Parent Evening 3 dec.pdf" target="_blank">25th November - GCSE Ready Parent Evening</a></li>
                     <li><a href="/assets/letters/2026-11/Children In Need 2026 Letter.pdf" target="_blank">13th November - Children In Need</a></li>
                     <li><a href="/assets/letters/2026-11/First All-Through event!.pdf" target="_blank">9th November - All-Through Event</a></li>
                     <li><a href="/assets/letters/2026-11/Victorian Day letter - Year 4 - November 2026.pdf" target="_blank">5th November - Victorian Day</a></li>
