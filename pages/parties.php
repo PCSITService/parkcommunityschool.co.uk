@@ -245,6 +245,11 @@ include('../partials/header.php');
         transform: translateX(5px);
     }
 
+    /* Info reveal boxes */
+    .reveal {
+        border-radius: var(--border-radius);
+    }
+
     /* Wedding section */
     .wedding-section {
         background: var(--light-gray);
@@ -455,8 +460,35 @@ include('../partials/header.php');
     }
 </style>
 
+<!-- Change page name to "Parties at Park" --> 
+
+
 <!-- INTRO SECTION -->
+
 <section class="intro-section">
+    <div class="grid-container">
+        <div class="intro-grid">
+            <div class="intro-content">
+                <h2>Parties at Park Community School</h2>
+                <p>Our community department provides a range of party package options to suit every child. Our set party packages are available to book on either a Saturday or Sunday for a set 2-hour time slot.</p>
+                <p>We also have a range of facilities on offer as spaces which allows you to hire in your own entertainment to bring your vision to life. </p>
+                <div class="cta-center">
+                    <a href="../assets/community/Party Leaflet October 26.pdf" target="_blank" class="cta-button">
+                        <i class="fas fa-download"></i>
+                        Download Price List
+                    </a>
+                </div>
+            </div>
+            <div class="intro-video">
+                <iframe src="https://player.vimeo.com/video/299177303" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Use on the New Faciliies page --> 
+
+<!--<section class="intro-section">
     <div class="grid-container">
         <div class="intro-grid">
             <div class="intro-content">
@@ -475,10 +507,10 @@ include('../partials/header.php');
             </div>
         </div>
     </div>
-</section>
+</section>-->
 
 <!-- FACILITIES SECTION -->
-<section class="facilities-section">
+<!--<section class="facilities-section">
     <div class="grid-container">
         <div class="section-header">
             <h2 class="section-title">World-Class Facilities</h2>
@@ -502,7 +534,7 @@ include('../partials/header.php');
             </div>
         </div>
     </div>
-</section>
+</section>-->
 
 <!-- PARTY PACKAGES SECTION -->
 <section class="packages-section">
@@ -511,17 +543,55 @@ include('../partials/header.php');
             <h2 class="section-title">Children's Party Packages</h2>
             <p class="section-subtitle">Magical celebrations that create lasting memories for your little ones</p>
         </div>
+
+        <!-- Inflatable Play zone Section -->
+
         <div class="packages-grid">
             <div class="package-card" data-open="pty-BouncyCastle">
                 <div class="package-image">
-                    <img src="/images/community/bouncycastle.jpg" alt="Pirate Bouncy Castle">
+                    <img src="/images/community/PlayZone.jpg" alt="Inflatable Play zone">
                 </div>
                 <div class="package-content">
-                    <h3 class="package-title">Pirate Bouncy Castle</h3>
-                    <p class="package-description">Adventure awaits with our exciting pirate-themed bouncy castle</p>
+                    <h3 class="package-title">Inflatable Play zone</h3>
+                    <p class="package-description">Perfect combination for younger children to play safely</p>
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
+            <!-- Info Reveal Section for Inflatable Play zone -->
+            <div class="reveal large" id="pty-BouncyCastle" data-reveal>
+                <h3>Inflatable Play zone & Soft Play</h3>
+                <p>This party takes place in our Activity Studio close to reception. We supply a matted area for children to play with our toys and an inflatable playzone. This party is recommended for young children between 0-2.</p>
+                <p></p>
+                <h3>Includes</h3>
+                <ul>
+                    <li>Inflatable Playzone </li>
+                    <li>A soft matted area with an assortment of soft toys for children to play with</li>
+                    <li>We supply a variety of background music</li>
+                    <li>2 tables covered with party coverings to sit 24 children</li>
+                    <li>Hot water pots and water jugs available on request </li>
+                </ul>
+                <p></p>
+                <h3>Limitations</h3>
+                <ul>
+                    <li>Children need to wear socks at all times and to remove glasses and jewellery for everyone's safety </li>
+                    <li>Package is not recommended for children above the age of 2</li>
+                    <li>No popcorn or candy floss machines</li>
+                </ul>
+                <p></p>
+                <h3>Available Days & Times</h3>
+                <ul>
+                    <li>Saturdays Sundays 10:00 - 12:00 & 13:00 - 15:00</li>
+                </ul>
+                <p><b>Two hours includes setting up and clearing away.</b></p>
+
+                <img src="/images/community/PlayZone.jpg" alt="Inflatable Play zone">
+
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- Bouncy Castle & Soft Play Section -->
 
             <div class="package-card" data-open="pty-SoftPlay">
                 <div class="package-image">
@@ -533,6 +603,41 @@ include('../partials/header.php');
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
+            <!-- Info Reveal Section for Bouncy Castle & Soft Play -->
+            <div class="reveal large" id="pty-SoftPlay" data-reveal>
+                <h3>Bouncy Castle & Soft Play</h3>
+                <p>This party takes place in our Activity Studio close to reception. We supply a matted area for children to play with our toys and bouncy castle. This party is recommended for young children aged between 0-4.</p>
+                <p></p>
+                <h3>Includes</h3>
+                <ul>
+                    <li>Bouncy Castle</li>
+                    <li>A soft matted area with an assortment of soft toys for children to play with</li>
+                    <li>We supply a variety of background music</li>
+                    <li>2 tables covered with party coverings to sit 24 children</li>
+                    <li>Hot water pots and water jugs available on request </li>
+                </ul>
+                <p></p>
+                <h3>Limitations</h3>
+                <ul>
+                    <li>Children need to wear socks at all times and to remove glasses and jewellery for everyone's safety </li>
+                    <li>Children above the age of 4 are not permitted on the bouncy castle due to safety restrictions</li>
+                    <li>No popcorn or candy floss machines</li>
+                </ul>
+                <p></p>
+                <h3>Available Days & Times</h3>
+                <ul>
+                    <li>Saturdays Sundays 10:00 - 12:00 & 13:00 - 15:00</li>
+                </ul>
+                <p><b>Two hours includes setting up and clearing away.</b></p>
+
+                <img src="/images/community/BouncyCastle_SoftPlay.png" alt="Bouncy Castle & Soft Play">
+
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- Assault Course & Bouncy Castle Section -->
 
             <div class="package-card" data-open="pty-AssaultCourse">
                 <div class="package-image">
@@ -544,17 +649,93 @@ include('../partials/header.php');
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
+            <!-- Info Reveal Section for Assault Course & Bouncy Castle -->
+            <div class="reveal large" id="pty-AssaultCourse" data-reveal>
+                <h3>Assault Course & Bouncy Castle</h3>
+                <p>Assault Course and Bouncy Castle Party Package is held in the Sports Hall. This is amazing value with a 2 piece assault course and a large bouncy castle.</p>
+                <p></p>
+                <h3>Includes</h3>
+                <ul>
+                    <li>Assault Course</li>
+                    <li>1 Bouncy Castle</li>
+                    <li>We supply a variety of background music</li>
+                    <li>2 tables covered with party coverings to sit 24 children</li>
+                    <li>Hot water pots and water jugs available on request </li>
+                    <li>Party host can bring their own food and it can be eaten in the sports hall</li>
+                </ul>
+                <p></p>
+                <h3>Limitations</h3>
+                <ul>
+                    <li>Minimum age of 6 years</li>
+                    <li>Maximum attending of 20 children</li>
+                    <li>Children need to wear socks at all times and to remove glasses and jewellery for everyone's safety</li>
+                    <li>Bouncy castle can have 8 children at a time up to the height of 1.65metres</li>
+                    <li>No popcorn or candy floss machines</li>
+                </ul>
+                <p></p>
+                <h3>Available Days & Times</h3>
+                <ul>
+                    <li>Saturdays Sundays 10:30 - 12:30 & 13:30 - 15:30</li>
+                </ul>
+                <p><b>Two hours includes setting up and clearing away.</b></p>
+
+                <img src="/images/community/AssaltCorurse.jpg" alt="Bouncy Castle & Soft Play">
+
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- Treasure Hunt Play n' Slide Section -->
 
             <div class="package-card" data-open="pty-TreasureHunt">
                 <div class="package-image">
                     <img src="/images/community/treasurehunt.jpg" alt="Treasure Hunt Play">
                 </div>
                 <div class="package-content">
-                    <h3 class="package-title">Treasure Hunt & Play</h3>
+                    <h3 class="package-title">Treasure Hunt Play n' Slide</h3>
                     <p class="package-description">Interactive treasure hunt with slides and bouncy castle fun</p>
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
+            <!-- Info Reveal Section for Treasure Hunt Play n' Slide -->
+            <div class="reveal large" id="pty-TreasureHunt" data-reveal>
+                <h3>Treasure Hunt Play n' Slide</h3>
+                <p>This party takes place in our theatre and includes an inflatable with a huge variety of obstacles, objects and a fantastic slide. It is incredibly safe vibrantly coloured in a pirate theme with a matching bouncy castle.</p>
+                <p></p>
+                <h3>Includes</h3>
+                <ul>
+                    <li>1 Inflatable Obstacle/Assault Course with slide.</li>
+                    <li>1 Bouncy Castle</li>
+                    <li>We supply a variety of background music</li>
+                    <li>2 tables covered with party coverings to sit 24 children</li>
+                    <li>Hot water pots and water jugs available on request </li>
+                    <li>Party host can bring their own food.</li>
+                </ul>
+                <p></p>
+                <h3>Limitations</h3>
+                <ul>
+                    <li>Minimum age of 3 years</li>
+                    <li>Maximum age of 8 years</li>
+                    <li>Maximum attending of 20 children</li>
+                    <li>Children need to wear socks at all times and to remove glasses and jewellery for everyone's safety</li>
+                    <li>No popcorn or candy floss machines</li>
+                </ul>
+                <p></p>
+                <h3>Available Days & Times</h3>
+                <ul>
+                    <li>Saturdays Sundays 10:00 - 12:00 & 13:00 - 15:00</li>
+                </ul>
+                <p><b>Two hours includes setting up and clearing away.</b></p>
+
+                <img src="/images/community/tressureslide.jpg" alt="Bouncy Castle & Soft Play">
+
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- Party Venue Space Section -->
 
             <div class="package-card" data-open="pty-PartySpace">
                 <div class="package-image">
@@ -566,29 +747,54 @@ include('../partials/header.php');
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
+            <!-- Info Reveal Section for Venue SpaceSection -->
+            <div class="reveal large" id="pty-PartySpace" data-reveal>
+                <ul>
+                    <p></p>
+                    <li><b>Please contact us for further details on the spaces we are able to offer.</b></li>
+                </ul>
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- Party Food Section -->
 
             <div class="package-card" data-open="pty-Extras">
                 <div class="package-image">
                     <img src="/images/community/optionalextras.jpg" alt="Optional Extras">
                 </div>
                 <div class="package-content">
-                    <h3 class="package-title">Optional Extras</h3>
-                    <p class="package-description">Add special touches to make your party even more memorable</p>
+                    <h3 class="package-title">Party Food (Optional)</h3>
+                    <p class="package-description"></p>
                     <span class="package-cta">Learn More <i class="fas fa-arrow-right"></i></span>
                 </div>
             </div>
         </div>
-        <div class="cta-center">
-            <a href="../assets/community/Party Leaflet October 26.pdf" target="_blank" class="cta-button">
-                <i class="fas fa-download"></i>
-                Party Package Brochure
-            </a>
-        </div>
+            <!-- Info Reveal Section for Part Food Section -->
+            <div class="reveal large" id="pty-Extras" data-reveal>
+                <h3>Children's Cold Party Box</h3>
+                <ul>
+                    <li>For a minimum of 20 children. Food options can be selected from our menu.</li>
+                </ul>
+                <h3>Children's Hot Party Box</h3>
+                <ul>
+                    <li>For a minimum of 20 children. Food options can be selected from our menu.</li>
+                </ul>
+                <h3>Adult's Buffet Platter</h3>
+                <ul>
+                    <li>Mixed Selection buffet for 10 adults.</li>
+                </ul>
+                <button class="close-button" data-close aria-label="Close modal" type="button">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
     </div>
 </section>
 
 <!-- WEDDING SECTION -->
-<section class="wedding-section">
+<!-- Section Archived -->
+<!--<section class="wedding-section">
     <div class="grid-container">
         <div class="section-header">
             <h2 class="section-title">Weddings at Park Community School</h2>
@@ -622,14 +828,14 @@ include('../partials/header.php');
             </a>
         </div>
     </div>
-</section>
+</section>-->
 
 <!-- CONTACT SECTION -->
 <section class="contact-section" id="contact">
     <div class="grid-container">
         <div class="section-header">
             <h2 class="section-title">Get In Touch</h2>
-            <p class="section-subtitle">Ready to book your perfect event? We're here to help make it happen</p>
+            <p></p>
         </div>
         <div class="contact-grid">
             <div class="contact-card">
@@ -638,9 +844,7 @@ include('../partials/header.php');
                     <div class="hours-block">
                         <h5>Office Hours</h5>
                         <ul class="hours-list">
-                            <li>Monday - Friday: 9am - 8pm</li>
-                            <li>Saturday: 9am - 4pm</li>
-                            <li>Sunday: 9am - 4pm</li>
+                            <li>Monday - Friday: 8:30am - 5pm</li>
                         </ul>
                     </div>
                     <div class="hours-block">
@@ -682,55 +886,6 @@ include('../partials/header.php');
     </div>
 </section>
 
-<!-- MODALS (Foundation 6) -->
-<!-- BouncyCastle -->
-<div class="reveal large" id="pty-BouncyCastle" data-reveal>
-    <?php include('../includes/community/bouncycastle.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
-<!-- SoftPlay -->
-<div class="reveal large" id="pty-SoftPlay" data-reveal>
-    <?php include('../includes/community/softplay.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
-<!-- AssaultCourse -->
-<div class="reveal large" id="pty-AssaultCourse" data-reveal>
-    <?php include('../includes/community/assaultcourse.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
-<!-- TreasureHunt -->
-<div class="reveal large" id="pty-TreasureHunt" data-reveal>
-    <?php include('../includes/community/treasurehunt.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
-<!-- PartySpace -->
-<div class="reveal large" id="pty-PartySpace" data-reveal>
-    <?php include('../includes/community/partyspace.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
-<!-- Extras -->
-<div class="reveal large" id="pty-Extras" data-reveal>
-    <?php include('../includes/community/extras.html') ?>
-    <button class="close-button" data-close aria-label="Close modal" type="button">
-        <span aria-hidden="true">&times;</span>
-    </button>
-</div>
-
 <script type="text/javascript" src="slick/slick.min.js"></script>
 <script>
 $(document).ready(function(){
@@ -752,14 +907,6 @@ $(document).ready(function(){
             $('html, body').stop().animate({
                 scrollTop: target.offset().top - 80
             }, 800);
-        }
-    });
-
-    // Add click handlers for package cards (Foundation 6)
-    $('.package-card').on('click', function() {
-        var modalId = $(this).attr('data-open');
-        if(modalId) {
-            $('#' + modalId).foundation('open');
         }
     });
 

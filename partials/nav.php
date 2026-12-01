@@ -316,14 +316,15 @@
                 <a href="javascript:void(0)">Much More</a>
                 <ul class="nav-dropdown">
                     <li><a href="/pages/park-catering-services.php">Catering</a></li>
-                    <li><a href="/pages/community-services.php">Community &amp; Services</a></li>
                     <li><a href="/pages/Connect4Families.php">Connect4Families</a></li>
                     <li><a href="/pages/dickinson-centre.php">Dickinson Centre</a></li>
+                    <li><a href="/pages/facilities.php">Facilities at Park</a></li>
                     <li><a href="/pages/farm.php">Farm</a></li>
                     <li><a href="/pages/greenpower.php">Greenpower</a></li>
                     <li><a href="/pages/garden.php">Horticulture Garden</a></li>
                     <li><a href="/pages/munch.php">MUNCH</a></li>
                     <li><a href="https://nursery.pcs.hants.sch.uk" target="_blank">Nursery</a></li>
+                    <li><a href="/pages/parties.php">Parties at Park</a></li>
                     <li><a href="/pages/theatre.php">Theatre</a></li>
                     <li><a href="/pages/ventures.php">Ventures</a></li>
                 </ul>
@@ -406,14 +407,15 @@
                 <button class="mobile-dropdown-toggle">Much More</button>
                 <ul class="mobile-dropdown">
                     <li><a href="/pages/park-catering-services.php">Catering</a></li>
-                    <li><a href="/pages/community-services.php">Community &amp; Services</a></li>
                     <li><a href="/pages/Connect4Families.php">Connect4Families</a></li>
                     <li><a href="/pages/dickinson-centre.php">Dickinson Centre</a></li>
+                    <li><a href="/pages/facilities.php">Facilities at Park</a></li>
                     <li><a href="/pages/farm.php">Farm</a></li>
                     <li><a href="/pages/greenpower.php">Greenpower</a></li>
                     <li><a href="/pages/garden.php">Horticulture Garden</a></li>
                     <li><a href="/pages/munch.php">MUNCH</a></li>
                     <li><a href="https://nursery.pcs.hants.sch.uk" target="_blank">Nursery</a></li>
+                    <li><a href="/pages/parties.php">Parties at Park</a></li>
                     <li><a href="/pages/theatre.php">Theatre</a></li>
                     <li><a href="/pages/ventures.php">Ventures</a></li>
                 </ul>
