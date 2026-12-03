@@ -184,6 +184,7 @@ include('../partials/header.php');
                         <li data-policy="governors allowances"><a href="/assets/policies/Governor Allowances - Nov 2024.pdf" target="_blank" class="policy-link">Governors' Allowances</a></li>
                         <li data-policy="health and safety"><a href="/assets/policies/Health and Safety - January 2026.pdf" target="_blank" class="policy-link">Health and Safety</a></li>
                         <li data-policy="homework"><a href="/assets/policies/Homework - January 2026.pdf" target="_blank" class="policy-link">Homework</a></li>
+                        <li data-policy="intimate care"><a href="/assets/policies/Intimate care Policy - Nov 2026.pdf" target="_blank" class="policy-link">Intimate Care</a></li>
                         <li data-policy="key stage 4 results ks4 gcse"><a href="/assets/statutory/ks4-results.pdf" target="_blank" class="policy-link">Key Stage 4 Results</a></li>
                         <li data-policy="leaver destinations"><a href="/assets/statutory/leaver-destinations.pdf" target="_blank" class="policy-link">Leaver Destinations</a></li>
                         <li data-policy="malpractice exams assessment"><a href="/assets/policies/malpractice-exams-assessment.pdf" target="_blank" class="policy-link">Malpractice (Exams Assessment)</a></li>
