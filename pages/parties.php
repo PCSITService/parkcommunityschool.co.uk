@@ -641,7 +641,7 @@ include('../partials/header.php');
 
             <div class="package-card" data-open="pty-AssaultCourse">
                 <div class="package-image">
-                    <img src="/images/community/assaultcourse.jpg" alt="Assault Course & Bouncy Castle">
+                    <img src="/images/community/assultcoursefview.jpg" alt="Assault Course & Bouncy Castle">
                 </div>
                 <div class="package-content">
                     <h3 class="package-title">Assault Course & Bouncy Castle</h3>
