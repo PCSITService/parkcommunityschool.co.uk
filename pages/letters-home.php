@@ -149,7 +149,7 @@ include('../partials/header.php');
             <div class="newsletter-item">
                 <h4>November 2026</h4>
                 <ul>
-                    <li><a href="/assets/letters/2026-11/Park Newsletter Nov 26.pdf" target="_blank">November School News Letter</a></li>
+                    <li><a href="/assets/letters/2026-11/Park_Newsletter_Nov26.pdf" target="_blank">November School News Letter</a></li>
                     <li><a href="/assets/letters/2026-11/Primary - School Meals and Allergen Information.pdf" target="_blank">27th November - School Meals and Allergen Information</a></li>
                     <li><a href="/assets/letters/2026-11/GCSE_Parent_Eve_03Dec.pdf" target="_blank">25th November - GCSE Ready Parent Evening</a></li>
                     <li><a href="/assets/letters/2026-11/Children In Need 2026 Letter.pdf" target="_blank">13th November - Children In Need</a></li>
