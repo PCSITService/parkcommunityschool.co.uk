@@ -137,6 +137,14 @@ include('../partials/header.php');
 <section class="content-section">
     <div class="grid-container">
         <div class="newsletter-list">
+            <!-- DECEMBER 2026 -->
+            <div class="newsletter-item">
+                <h4>December 2026</h4>
+                <ul>
+                    <li><a href="/assets/letters/2026-12/Goodwood_Letter_Yr8.pdf" target="_blank">4th December - Goodwood Letter</a></li>
+                </ul>
+            </div>
+
             <!-- NOVEMBER 2026 -->
             <div class="newsletter-item">
                 <h4>November 2026</h4>
