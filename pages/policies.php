@@ -156,7 +156,7 @@ include('../partials/header.php');
                         <!--<li data-policy="accessibility"><a href="/pages/accessibility-track.php?from=Policy" target="_blank" class="policy-link">Accessibility</a></li> Tracker -->
                         <li data-policy="administration of medicines"><a href="/assets/policies/administration-of-medicines.pdf" target="_blank" class="policy-link">Administration of Medicines</a></li>
                         <li data-policy="admission arrangements"><a href="/pages/admissions.php" class="policy-link">Admission Arrangements</a></li>
-                        <li data-policy="admissions 2026-2027"><a href="/assets/policies/Admissions Policy 2026-2027.pdf" target="_blank" class="policy-link">Admissions 2026-2027</a></li>
+                        <li data-policy="admissions 2027-2028"><a href="/assets/policies/Admissions Policy 2027-2028.pdf" target="_blank" class="policy-link">Admissions 2027-2028</a></li>
                         <li data-policy="allergy safety"><a href="/assets/policies/Allergy Safety Policy - September 2026.pdf" target="_blank" class="policy-link">Allergy Safety</a></li>
                         <li data-policy="anti-bullying anti bullying"><a href="/assets/policies/Anti Bullying - December 2024.pdf" target="_blank" class="policy-link">Anti-Bullying</a></li>
                         <li data-policy="attendance 2026"><a href="/assets/policies/Attendance - July 2026.pdf" target="_blank" class="policy-link">Attendance</a></li>
