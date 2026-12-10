@@ -141,6 +141,7 @@ include('../partials/header.php');
             <div class="newsletter-item">
                 <h4>December 2026</h4>
                 <ul>
+                    <li><a href="/assets/letters/2026-12/End_of_Term_letter_dec_26.pdf" target="_blank">10th December - End of Term Letter</a></li>
                     <li><a href="/assets/letters/2026-12/Goodwood_Letter_Yr8.pdf" target="_blank">4th December - Goodwood Letter</a></li>
                 </ul>
             </div>
