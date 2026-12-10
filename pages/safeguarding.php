@@ -430,7 +430,7 @@ include('../partials/header.php');
                 </div>
                 <h3 class="resource-title">Safeguarding Adults</h3>
                 <p class="resource-description">Safeguarding policy for adults within our school community</p>
-                <a href="../assets/policies/Safeguarding Adults  - November 2023.pdf" target="_blank" class="resource-button">Download Policy</a>
+                <a href="../assets/policies/Safeguarding Adults  - November 2026.pdf" target="_blank" class="resource-button">Download Policy</a>
             </div>
 
             <div class="resource-card">
